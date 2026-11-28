@@ -1,0 +1,40 @@
+{
+  "$schema": "https://opencode.ai/v2/cli.json",
+  "plugins": [
+    "@mohak34/opencode-notifier@latest",
+    "-opencode.notifications"
+  ],
+  "theme": {
+    "name": "catppuccin"
+  },
+  "diffs": {
+    "wrap": "word",
+    "view": "auto",
+    "tree": true
+  },
+  "session": {
+    "sidebar": "auto",
+    "scrollbar": true,
+    "thinking": "hide",
+    "markdown": "rendered",
+    "verbosity": "medium",
+    "image_preview": false,
+    "permissions": "prompt"
+  },
+  "animations": true,
+  "scroll": {
+    "acceleration": true
+  },
+  "attention": {
+    "notifications": true
+  },
+  "terminal": {
+    "copy": "select"
+  },
+  "tabs": {
+    "mode": "auto",
+    "scope": "cwd",
+    "layout": "horizontal",
+    "indicators": "status"
+  }
+}
