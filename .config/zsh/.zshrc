@@ -99,8 +99,8 @@ fi
 ###############
 
 
+export VISUAL=nvim
 export EDITOR=vim
-export VISUAL=vi
 
 setopt HIST_IGNORE_SPACE
 setopt SHARE_HISTORY
