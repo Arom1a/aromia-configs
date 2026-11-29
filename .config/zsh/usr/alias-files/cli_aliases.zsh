@@ -26,3 +26,5 @@ alias venv="source ./venv/bin/activate"
 alias bstm="neovide ~/Creation/thoughts"
 
 alias purge_DS="fd -d=3 -ug .DS_Store -x rm"
+
+alias sctl=systemctl
