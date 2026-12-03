@@ -104,7 +104,8 @@ export EDITOR=vim
 
 setopt HIST_IGNORE_SPACE
 setopt SHARE_HISTORY
-setopt APPEND_HISTORY
+unsetopt CLOBBER # `>` do not overwrite file
+setopt APPEND_HISTORY # `>>` create a missing file
 setopt HIST_IGNORE_DUPS
 setopt HIST_REDUCE_BLANKS
 export SAVEHIST=1000000
