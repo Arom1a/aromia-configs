@@ -22,11 +22,11 @@ return {
           "!.git/",
         },
         file_ignore_patterns = {
-          "node_modules",
-          "build",
-          "dist",
+          "node_modules/",
+          "build/",
+          "dist/",
           "pnpm-lock.yaml",
-          "target",
+          "target/",
         },
       },
       pickers = {
